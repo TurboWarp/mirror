@@ -33,7 +33,7 @@ jobs:
       run: |
         cd scratch-gui
         npm ci
-        NODE_ENV=production ROUTING_STYLE=hash npm run build
+        NODE_ENV=production ROUTING_STYLE=hash npm run webpack
     - name: Patch
       run: python3 patch.py
     - name: Upload pages artifact
